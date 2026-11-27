@@ -1,0 +1,55 @@
+{
+  "site": "masa-yoga-bali",
+  "originalUrl": "https://masayogabali.com/",
+  "originalDomain": "masayogabali.com",
+  "siteType": "single-page",
+  "industry": "yoga-studio",
+  "autoDeploy": false,
+  "homePageLocked": false,
+
+  "fonts": {
+    "logoFont": "Raleway / Cardo (logo is an image; closest readable match)",
+    "allowed": ["Raleway", "Cardo"],
+    "maxFamilies": 2
+  },
+  "colours": {
+    "brand": ["#1e3a5f", "#4a90a4"],
+    "maxBrandColours": 2
+  },
+  "header": {
+    "behaviour": "sticky",
+    "navMinPx": 16
+  },
+  "layout": {
+    "maxSideMarginPx": 64,
+    "maxSectionPaddingPx": 96,
+    "maxFooterVh": 0.4,
+    "footerFitsWithLastSection": true,
+    "sectionsFitOneScreen": "single-page",
+    "exemptSelectors": []
+  },
+  "content": {
+    "copy": "short",
+    "allowEyebrows": false,
+    "allowNumberLabels": false
+  },
+  "motion": {
+    "scrollAnimations": "rich",
+    "allowPinnedSections": false,
+    "allowCursorEffects": false,
+    "heroVideoControls": false
+  },
+  "images": {
+    "allowGeneratedImages": false
+  },
+  "design": {
+    "primary": "Organic Modernism + Japanese Minimalism",
+    "supporting": ["Editorial Design"],
+    "layout": ["Asymmetric editorial layouts", "Cinematic scrollytelling"],
+    "interaction": ["Kinetic typography", "3D ribbon motif", "Parallax image depth"]
+  },
+  "notes": [
+    "Original MASA Yoga Bali logo is an image; site uses Raleway for UI/sans and Cardo for body/serif.",
+    "YACEP modules originally numbered 01-10; will be reviewed against the no-number-label rule."
+  ]
+}
